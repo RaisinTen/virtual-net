@@ -1,0 +1,13 @@
+{
+  "name": "virtual-net",
+  "version": "1.0.0",
+  "description": "Simulate a virtual network with isolated nodes",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs"
+}
